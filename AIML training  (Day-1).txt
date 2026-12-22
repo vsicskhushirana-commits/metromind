@@ -1,0 +1,16 @@
+Student_ID,Name,Age,Gender,City,State,Course,Marks
+1,Aarav,20,Male,Kanpur,Uttar Pradesh,BCA,85
+2,Khushi,19,Female,Lucknow,Uttar Pradesh,BCA,92
+3,Rahul,21,Male,Delhi,Delhi,BTech,78
+4,Priya,20,Female,Jaipur,Rajasthan,BBA,88
+5,Aman,22,Male,Patna,Bihar,BCA,75
+6,Neha,19,Female,Mumbai,Maharashtra,BCom,90
+7,Rohan,21,Male,Bhopal,Madhya Pradesh,BCA,82
+8,Anjali,20,Female,Varanasi,Uttar Pradesh,BSc,95
+9,Vikas,22,Male,Pune,Maharashtra,BTech,69
+10,Simran,19,Female,Chandigarh,Punjab,BCA,87
+11,Aditya,21,Male,Agra,Uttar Pradesh,BBA,80
+12,Pooja,20,Female,Kolkata,West Bengal,BCom,91
+13,Karan,22,Male,Chennai,Tamil Nadu,BCA,73
+14,Meera,19,Female,Bengaluru,Karnataka,BSc,89
+15,Arjun,21,Male,Hyderabad,Telangana,BTech,94
